@@ -15,7 +15,6 @@ class Solution {
                 left++;
             }
         }
-
         // Agar koi valid subarray nahi mila toh 0 return karein
         return minLength == Integer.MAX_VALUE ? 0 : minLength;
     }
